@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="7ca972f3-4cf7-464b-b5b7-5d5d96b40bf3">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<style name="Title" fontName="Times New Roman" fontSize="50" isBold="true" pdfFontName="Times-Bold"/>
+	<style name="SubTitle" forecolor="#736343" fontName="Arial" fontSize="18"/>
+	<style name="Column header" forecolor="#666666" fontName="Arial" fontSize="12" isBold="true"/>
+	<style name="Detail" fontName="Arial" fontSize="12"/>
+	<style name="Row" mode="Transparent">
+		<conditionalStyle>
+			<conditionExpression><![CDATA[$V{REPORT_COUNT}%2 == 0]]></conditionExpression>
+			<style backcolor="#E6DAC3"/>
+		</conditionalStyle>
+	</style>
+	<queryString language="SQL">
+		<![CDATA[SELECT * from sms_user]]>
+	</queryString>
+	<field name="id" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="lastName" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="firstName" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="sex" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="dob" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tel" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="status" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="stateOfOrigin" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="height" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="rank" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="department" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="dateRecruited" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="qualification" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="remark" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="image" class="java.lang.Object">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="136" splitType="Stretch">
+			<image>
+				<reportElement x="0" y="0" width="134" height="113" uuid="4e285c54-ee64-4055-bde9-f4cc2c20715b"/>
+				<imageExpression><![CDATA["coffee.jpg"]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement style="Title" x="259" y="0" width="323" height="62" uuid="49227249-1bea-43eb-a69d-47ce07d74f77"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font size="36" pdfFontName="Times-Roman"/>
+				</textElement>
+				<text><![CDATA[Nigeria Police Force]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="SubTitle" x="350" y="62" width="162" height="22" uuid="47f2f10a-809c-474e-a348-152014b2126b"/>
+				<textElement>
+					<font fontName="Times New Roman" pdfFontName="Times-Roman"/>
+				</textElement>
+				<text><![CDATA[Personal Information]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="16" splitType="Stretch">
+			<line>
+				<reportElement positionType="FixRelativeToBottom" x="0" y="15" width="555" height="1" uuid="9c03face-3d02-41f7-93ae-8953e143b286"/>
+				<graphicElement>
+					<pen lineWidth="0.5" lineColor="#999999"/>
+				</graphicElement>
+			</line>
+			<staticText>
+				<reportElement style="Column header" x="0" y="0" width="37" height="15" forecolor="#736343" uuid="86e64a34-3fdb-49da-8063-4a57c6483972"/>
+				<text><![CDATA[id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="56" y="0" width="61" height="15" forecolor="#736343" uuid="b61f95bd-b7e5-4e87-a311-9668e9c9fed5"/>
+				<text><![CDATA[lastName]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="134" y="1" width="62" height="15" forecolor="#736343" uuid="ae008647-c839-4d05-885e-107bbc3cee4d"/>
+				<text><![CDATA[firstName]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="209" y="1" width="37" height="15" forecolor="#736343" uuid="6e7afb05-5849-49b7-9bc8-3838443be8d7"/>
+				<text><![CDATA[sex]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="259" y="1" width="54" height="15" forecolor="#736343" uuid="a7b8d29c-cd9e-49b2-9d25-66a98de80710"/>
+				<text><![CDATA[dob]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="313" y="1" width="37" height="15" forecolor="#736343" uuid="53dfd7af-28d2-4df6-a523-2bcebeec6f74"/>
+				<text><![CDATA[tel]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="370" y="0" width="37" height="15" forecolor="#736343" uuid="037d74f2-d7ad-4225-b202-1545c0da7ab4"/>
+				<text><![CDATA[status]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="432" y="1" width="37" height="15" forecolor="#736343" uuid="11a0a7a0-8f57-4237-b230-9c97ca8c8bb6"/>
+				<text><![CDATA[stateOfOrigin]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="481" y="1" width="37" height="15" forecolor="#736343" uuid="ecc1ad10-2bc6-4bb7-98fb-53b8f106c732"/>
+				<text><![CDATA[height]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="518" y="1" width="37" height="15" forecolor="#736343" uuid="b9c8cf37-cf67-4766-b3ab-04201620d464"/>
+				<text><![CDATA[rank]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="566" y="0" width="75" height="15" forecolor="#736343" uuid="43bb02f4-cced-4adb-a13b-5eab95ca281e"/>
+				<text><![CDATA[department]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="653" y="1" width="37" height="15" forecolor="#736343" uuid="32eff3a8-8321-4016-95bb-089e2a6e7e8e"/>
+				<text><![CDATA[dateRecruited]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="690" y="1" width="37" height="15" forecolor="#736343" uuid="01d21d86-1564-4506-b499-3ee1b6e522d1"/>
+				<text><![CDATA[qualification]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="727" y="1" width="38" height="15" forecolor="#736343" uuid="77517bfa-8bdc-46d3-8a8a-77342ada7ef3"/>
+				<text><![CDATA[remark]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="765" y="1" width="37" height="15" forecolor="#736343" uuid="5a869600-836b-481c-b414-99fc3acf9f37"/>
+				<text><![CDATA[image]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="15" splitType="Stretch">
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="727" y="0" width="37" height="15" uuid="65b8ca01-3c96-4c07-bd3d-7a53d1db9d71"/>
+				<textFieldExpression><![CDATA[$F{remark}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="690" y="0" width="37" height="15" uuid="07bfed58-6766-428d-bc9e-86c07cc1151b"/>
+				<textFieldExpression><![CDATA[$F{qualification}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="653" y="0" width="37" height="15" uuid="3ec475c4-ef81-4a7a-ab6f-6c627b1d54e7"/>
+				<textFieldExpression><![CDATA[$F{dateRecruited}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="566" y="0" width="37" height="15" uuid="ec788305-5148-42be-89c0-d689074befb1"/>
+				<textFieldExpression><![CDATA[$F{department}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="518" y="0" width="37" height="15" uuid="e1586c07-c0c2-491e-bfd9-bc5913e8244a"/>
+				<textFieldExpression><![CDATA[$F{rank}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="481" y="0" width="37" height="15" uuid="1018c85b-215a-4cb7-a920-54fa77efdfcb"/>
+				<textFieldExpression><![CDATA[$F{height}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="370" y="0" width="37" height="15" uuid="9f9a86d1-57cf-43fd-b4a2-eb55c96c5872"/>
+				<textFieldExpression><![CDATA[$F{status}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="313" y="0" width="37" height="15" uuid="519318b7-e50b-4239-a2f7-44eb7135b827"/>
+				<textFieldExpression><![CDATA[$F{tel}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="259" y="0" width="54" height="15" uuid="9e34d360-198c-4278-a0d4-3f561deb436c"/>
+				<textFieldExpression><![CDATA[$F{dob}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="209" y="0" width="37" height="15" uuid="aa7b7350-7334-4c55-bc26-9988a5ade9cb"/>
+				<textFieldExpression><![CDATA[$F{sex}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="134" y="0" width="37" height="15" uuid="84763e38-97ca-4eb8-9508-80fd41a57b1f"/>
+				<textFieldExpression><![CDATA[$F{firstName}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="56" y="0" width="37" height="15" uuid="5797692b-88b1-464e-b009-df5330e08bfa"/>
+				<textFieldExpression><![CDATA[$F{lastName}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="1" y="0" width="37" height="15" uuid="6bca12b8-b231-47a5-b235-d6e406922560"/>
+				<textFieldExpression><![CDATA[$F{id}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="432" y="-1" width="37" height="15" uuid="07e4b6bb-26bb-4847-bb12-062bfe411734"/>
+				<textFieldExpression><![CDATA[$F{stateOfOrigin}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Detail" x="765" y="-1" width="37" height="15" uuid="f1266815-fa59-4e65-bb11-3b4e5a01d6e1"/>
+				<textFieldExpression><![CDATA[""+$F{image}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch">
+			<line>
+				<reportElement positionType="FixRelativeToBottom" x="0" y="3" width="555" height="1" uuid="b9d8025f-1824-48f8-a838-d9987d9b7ca6"/>
+				<graphicElement>
+					<pen lineWidth="0.5" lineColor="#999999"/>
+				</graphicElement>
+			</line>
+			<frame>
+				<reportElement style="Row" mode="Opaque" x="17" y="4" width="313" height="15" uuid="65adc914-f0cb-40e4-aba5-6f11b78de49b"/>
+			</frame>
+		</band>
+	</columnFooter>
+	<pageFooter>
+		<band height="25" splitType="Stretch">
+			<frame>
+				<reportElement mode="Opaque" x="-21" y="1" width="823" height="24" forecolor="#D0B48E" backcolor="#F2EBDF" uuid="fc3c7ac4-02f8-4dce-badb-2aa312c0e596"/>
+				<textField evaluationTime="Report">
+					<reportElement style="Column header" x="533" y="0" width="40" height="20" forecolor="#736343" uuid="b39a25a1-d431-4765-afc7-3565880efbc9"/>
+					<textElement verticalAlignment="Middle">
+						<font size="10" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA[" " + $V{PAGE_NUMBER}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement style="Column header" x="453" y="0" width="80" height="20" forecolor="#736343" uuid="21a446a5-e2e4-4807-90a7-980309e7a396"/>
+					<textElement textAlignment="Right" verticalAlignment="Middle">
+						<font size="10" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA["Page "+$V{PAGE_NUMBER}+" of"]]></textFieldExpression>
+				</textField>
+				<textField pattern="EEEEE dd MMMMM yyyy">
+					<reportElement style="Column header" x="22" y="1" width="197" height="20" forecolor="#736343" uuid="b5d0ea64-6b15-42eb-ba51-18a0c7622ca0"/>
+					<textElement verticalAlignment="Middle">
+						<font size="10" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+				</textField>
+			</frame>
+		</band>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>
